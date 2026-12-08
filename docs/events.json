@@ -1,286 +1,6 @@
 {
-  "generatedAt": "2026-11-30T21:51:19.843601-06:00",
+  "generatedAt": "2026-12-07T20:59:04.816116-06:00",
   "events": [
-    {
-      "id": "32cd1fe8e3f75858",
-      "title": "NOAH with Ty McTaggart",
-      "venue": "Gravity Espresso & Wine Bar",
-      "start": "2026-12-02T18:30:00-06:00",
-      "url": "https://www.stagehand.app/events/24318",
-      "description": "NOAH. is an Aussie indie-folk singer-songwriter living between Melbourne and Calgary. Over the past three years, his travels through Canada and beyond have shaped his songs around movement, changing landscapes, unexpected connections and finding home in more than one place. Honest and observant, NOAH. finds softness in messy places, writing about desire, disconnection, identity and longing to be understood. Following a debut EP and singles including “Mr Fox,” NOAH. is developing a new collection",
-      "end": "2026-12-02T20:30:00-06:00"
-    },
-    {
-      "id": "b989fb7278242258",
-      "title": "OPEN MIC",
-      "venue": "Ironwood Stage & Grill",
-      "start": "2026-12-02T19:00:00-06:00",
-      "url": "https://www.stagehand.app/events/24163",
-      "description": "NO COVER"
-    },
-    {
-      "id": "a1e2412652dfe829",
-      "title": "AE West Artist Extravaganza Showcase",
-      "venue": "Studio Bell",
-      "start": "2026-12-02T19:00:00-06:00",
-      "url": "https://www.studiobell.ca/whats-on/event/ae-west-artist-extravaganza-showcase-2026/",
-      "description": "Canada’s Music Incubator (CMI) and the National Music Centre (NMC) present the 2026 AE West Artist Extravaganza Showcase, a free live concert at the King Eddy on December 2."
-    },
-    {
-      "id": "c7c6c6dc03abdfb6",
-      "title": "AE West Artist Extravaganza Showcase",
-      "venue": "The King Eddy",
-      "start": "2026-12-02T19:00:00-06:00",
-      "url": "https://kingeddy.ca/event/ae-west-artist-extravaganza-showcase-2026/",
-      "description": "7:00 pm No cover"
-    },
-    {
-      "id": "380c5d0e320c6a6f",
-      "title": "Hockey Happy Hour",
-      "venue": "The King Eddy",
-      "start": "2026-12-03T14:00:00-06:00",
-      "url": "https://kingeddy.ca/event/hockey-happy-hour-77/",
-      "description": "2:00 pm No cover"
-    },
-    {
-      "id": "d708942342ae4b4a",
-      "title": "Author in Residence Final Reading: Works in Progress",
-      "venue": "Central Library",
-      "start": "2026-12-03T18:00:00-06:00",
-      "url": "https://www.calgarylibrary.ca/events-and-programs/programs/childrens-illustrator-in-residence-final-exhibit-stories-and-sketches",
-      "description": "Author in Residence Final Reading: Works in Progress Central Library | December 3 | 6:00 pm Join Rachel Curtis for the opening reception of her final residency exhibit. Explore artwork and sketches created throughout the residency, hear from the artist about her creative process, and enjoy light refreshments. Register Now"
-    },
-    {
-      "id": "f9b8b8e8fcbea4f0",
-      "title": "Looking for Programs?",
-      "venue": "Central Library",
-      "start": "2026-12-03T18:00:00-06:00",
-      "url": "https://www.calgarylibrary.ca/events-and-programs",
-      "description": "Events Learn something new, improve a skill, and connect with the community at Library events across the city. Events & Programs / Events / Something Is Always Happening at the Library Discover a wide range of engaging events for all ages. Learn about space or ancient history, drop in for live theatre and musical performances, learn about different dances performed at a powwow, enjoy a storytime , and so much more. Seniors Drop-In Social Club Looking to connect with others? The Seniors Drop-in S"
-    },
-    {
-      "id": "4eb38a122b286aca",
-      "title": "Bridgette Yarwood",
-      "venue": "Gravity Espresso & Wine Bar",
-      "start": "2026-12-03T18:30:00-06:00",
-      "url": "https://www.stagehand.app/events/24319",
-      "description": "Bridgette Yarwood is a Calgary-based singer-songwriter, live performer, and vocal instructor who recently relocated from Lethbridge. With a powerful, soulful voice and a multi-genre approach to songwriting, her music blends influences from rock, pop and R&B. Performing a mix of upbeat crowd favourites and original music, Bridgette brings energy, personality, and a distinctive sound to the stage. With over 18 years of experience as a vocal instructor, she is also the founder of Sing A Song That's",
-      "end": "2026-12-03T20:30:00-06:00"
-    },
-    {
-      "id": "b93b895917d4bd42",
-      "title": "Jazz & Soul at The Attic",
-      "venue": "The Attic",
-      "start": "2026-12-03T19:30:00-06:00",
-      "url": "https://www.theatticyyc.ca/events",
-      "description": "Recurring series published by The Attic; confirm details before attending."
-    },
-    {
-      "id": "9f2bd6bf92d61dc7",
-      "title": "ROCKY MOUNTAIN JAZZ ORCHESTRA with PAT BELLIVIEAU",
-      "venue": "Ironwood Stage & Grill",
-      "start": "2026-12-03T19:30:00-06:00",
-      "url": "https://www.stagehand.app/events/24164",
-      "description": "$15"
-    },
-    {
-      "id": "5a297a55e54d763a",
-      "title": "Tryg Strand & The Band",
-      "venue": "The King Eddy",
-      "start": "2026-12-03T19:30:00-06:00",
-      "url": "https://kingeddy.ca/event/tryg-strand-the-band/",
-      "description": "7:30 pm $15 in advance or $20 at the door"
-    },
-    {
-      "id": "8490136f15eab41c",
-      "title": "MIKE EDEL with NATALIE INGA",
-      "venue": "Ironwood Stage & Grill",
-      "start": "2026-12-04T20:00:00-06:00",
-      "url": "https://www.stagehand.app/events/24165",
-      "description": "$25"
-    },
-    {
-      "id": "115e97e7de699a0d",
-      "title": "NMC Tours: Greatest Hits",
-      "venue": "Studio Bell",
-      "start": "2026-12-05T11:00:00-06:00",
-      "url": "https://www.studiobell.ca/whats-on/event/nmc-tours-greatest-hits-2026-9/",
-      "description": "Dive into the world of music technology and explore unique instruments from the National Music Centre’s world-renowned collection."
-    },
-    {
-      "id": "0e79f3a7460529a1",
-      "title": "PlayLab: Holiday Edition — Storybook Sounds",
-      "venue": "Studio Bell",
-      "start": "2026-12-05T11:30:00-06:00",
-      "url": "https://www.studiobell.ca/whats-on/event/playlab-holiday-edition-storybook-sounds/",
-      "description": "Visit NMC’s free music playground for festive family fun on weekends and select holiday dates throughout December and the first weekend of January.",
-      "end": "2026-12-05T14:30:00-06:00"
-    },
-    {
-      "id": "99d8448ed4e74835",
-      "title": "Acoustic Afternoons with Dempsey Bolton",
-      "venue": "The King Eddy",
-      "start": "2026-12-05T11:30:00-06:00",
-      "url": "https://kingeddy.ca/event/acoustic-afternoons-with-dempsey-bolton-9/",
-      "description": "11:30 am No cover"
-    },
-    {
-      "id": "a561f55654ae38cd",
-      "title": "NMC Tours: Backstage Pass",
-      "venue": "Studio Bell",
-      "start": "2026-12-05T12:00:00-06:00",
-      "url": "https://www.studiobell.ca/whats-on/event/nmc-tours-backstage-pass-2026-9/",
-      "description": "Take an exclusive tour backstage at Studio Bell and see music come to life in the National Music Centre’s recording studios!"
-    },
-    {
-      "id": "70642553d149be50",
-      "title": "NMC Tours: Backstage Pass",
-      "venue": "Studio Bell",
-      "start": "2026-12-05T13:30:00-06:00",
-      "url": "https://www.studiobell.ca/whats-on/event/nmc-tours-backstage-pass-2026-9/",
-      "description": "Take an exclusive tour backstage at Studio Bell and see music come to life in the National Music Centre’s recording studios!"
-    },
-    {
-      "id": "7e3c42627ce332ee",
-      "title": "BLUEGRASS SESSIONS with The 9TH AVENUE ALLSTARS",
-      "venue": "Ironwood Stage & Grill",
-      "start": "2026-12-05T14:00:00-06:00",
-      "url": "https://www.stagehand.app/events/24166",
-      "description": "NO COVER",
-      "end": "2026-12-05T16:00:00-06:00"
-    },
-    {
-      "id": "19e06bda302b36f5",
-      "title": "NMC Tours: Greatest Hits",
-      "venue": "Studio Bell",
-      "start": "2026-12-05T14:30:00-06:00",
-      "url": "https://www.studiobell.ca/whats-on/event/nmc-tours-greatest-hits-2026-9/",
-      "description": "Dive into the world of music technology and explore unique instruments from the National Music Centre’s world-renowned collection."
-    },
-    {
-      "id": "dfc1e1af0cc300bf",
-      "title": "Noah Bolton",
-      "venue": "Gravity Espresso & Wine Bar",
-      "start": "2026-12-05T18:30:00-06:00",
-      "url": "https://www.stagehand.app/events/24320",
-      "description": "Noah Bolton is a singer-songwriter from Cochrane, AB. Noah blends pop and folk into an intimate, soulful sound that captures an audience. Writing and performing since his early teens, Noah brings honest, introspective songwriting to life with smooth vocals and guitar. His music is often compared to Jack Johnson, John Mayer & Justin Bieber, and these artists serve as an inspiration to Noah’s original music as well as his overall sound. — $10",
-      "end": "2026-12-05T20:30:00-06:00"
-    },
-    {
-      "id": "99d45aa9430bee08",
-      "title": "Carly's Angels Drag Show",
-      "venue": "The Attic",
-      "start": "2026-12-05T20:00:00-06:00",
-      "url": "https://www.theatticyyc.ca/events",
-      "description": "Recurring series published by The Attic; confirm details before attending."
-    },
-    {
-      "id": "6b86574c603f6757",
-      "title": "BROTHER BICKER BICKER BAND, \"Rocky Mountain Christmas Fundraiser\"",
-      "venue": "Ironwood Stage & Grill",
-      "start": "2026-12-05T20:00:00-06:00",
-      "url": "https://www.stagehand.app/events/24167",
-      "description": "$30"
-    },
-    {
-      "id": "8c18e208004a5c8b",
-      "title": "NMC Tours: Greatest Hits",
-      "venue": "Studio Bell",
-      "start": "2026-12-06T11:00:00-06:00",
-      "url": "https://www.studiobell.ca/whats-on/event/nmc-tours-greatest-hits-2026-10/",
-      "description": "Dive into the world of music technology and explore unique instruments from the National Music Centre’s world-renowned collection."
-    },
-    {
-      "id": "af0bd71f4823f54e",
-      "title": "Songsmith Sundays with Carter Felker",
-      "venue": "The King Eddy",
-      "start": "2026-12-06T11:30:00-06:00",
-      "url": "https://kingeddy.ca/event/songsmith-sundays-with-carter-felker-229/",
-      "description": "11:30 am No cover"
-    },
-    {
-      "id": "5126968a36248fa1",
-      "title": "Morning Glory Burlesque Brunch",
-      "venue": "The Attic",
-      "start": "2026-12-06T12:00:00-06:00",
-      "url": "https://www.theatticyyc.ca/events",
-      "description": "Recurring series published by The Attic; confirm details before attending."
-    },
-    {
-      "id": "003a323fa3f20048",
-      "title": "NMC Tours: Backstage Pass",
-      "venue": "Studio Bell",
-      "start": "2026-12-06T12:00:00-06:00",
-      "url": "https://www.studiobell.ca/whats-on/event/nmc-tours-backstage-pass-2026-10/",
-      "description": "Take an exclusive tour backstage at Studio Bell and see music come to life in the National Music Centre’s recording studios!"
-    },
-    {
-      "id": "10454ef3263df113",
-      "title": "NMC Tours: Backstage Pass",
-      "venue": "Studio Bell",
-      "start": "2026-12-06T13:30:00-06:00",
-      "url": "https://www.studiobell.ca/whats-on/event/nmc-tours-backstage-pass-2026-10/",
-      "description": "Take an exclusive tour backstage at Studio Bell and see music come to life in the National Music Centre’s recording studios!"
-    },
-    {
-      "id": "20f2c0ae62bc93b4",
-      "title": "Sunday Jazz Jam",
-      "venue": "Gravity Espresso & Wine Bar",
-      "start": "2026-12-06T14:00:00-06:00",
-      "url": "https://www.stagehand.app/events/24525",
-      "description": "Local jazz musicians - John McRory and Brian Niblock invite special guests and host this weekly jazz jam. — By Donation tips gratefully accepted",
-      "end": "2026-12-06T16:30:00-06:00"
-    },
-    {
-      "id": "587bca054b58bfd1",
-      "title": "RATTLE n' STRUM",
-      "venue": "Ironwood Stage & Grill",
-      "start": "2026-12-06T14:00:00-06:00",
-      "url": "https://www.stagehand.app/events/24168",
-      "description": "$10 ADULTS /$5 KIDS",
-      "end": "2026-12-06T16:00:00-06:00"
-    },
-    {
-      "id": "cae250ca6dfae8b3",
-      "title": "Liner Notes: Inside the Rolling Stones Mobile Studio — 'Machine Head' (SOLD OUT)",
-      "venue": "Studio Bell",
-      "start": "2026-12-06T14:00:00-06:00",
-      "url": "https://www.studiobell.ca/whats-on/event/liner-notes-inside-the-rolling-stones-mobile-studio-machine-head-2/",
-      "description": "Liner Notes: Inside the Rolling Stones Mobile Studio is part storytelling tour, part listening session, exploring 'Machine Head' and other legendary albums recorded in the RSM."
-    },
-    {
-      "id": "8dacec24c0a353c1",
-      "title": "NMC Tours: Greatest Hits",
-      "venue": "Studio Bell",
-      "start": "2026-12-06T14:30:00-06:00",
-      "url": "https://www.studiobell.ca/whats-on/event/nmc-tours-greatest-hits-2026-10/",
-      "description": "Dive into the world of music technology and explore unique instruments from the National Music Centre’s world-renowned collection."
-    },
-    {
-      "id": "4e6a1eac3e03c297",
-      "title": "FOX BIG BAND Christmas Show",
-      "venue": "Ironwood Stage & Grill",
-      "start": "2026-12-06T18:00:00-06:00",
-      "url": "https://www.stagehand.app/events/24340",
-      "description": "$30 ADULTS / $17 STUDENTS",
-      "end": "2026-12-07T16:00:00-06:00"
-    },
-    {
-      "id": "86cfe28493bf5fcc",
-      "title": "Laugh Loft Stand-Up Comedy",
-      "venue": "The Attic",
-      "start": "2026-12-06T19:30:00-06:00",
-      "url": "https://www.theatticyyc.ca/events",
-      "description": "Recurring series published by The Attic; confirm details before attending."
-    },
-    {
-      "id": "c1163f91ca9ceed4",
-      "title": "SUMMIT BIG BAND & RAZZAMA BIG BAND (a double big bill)",
-      "venue": "Ironwood Stage & Grill",
-      "start": "2026-12-07T19:00:00-06:00",
-      "url": "https://www.stagehand.app/events/24209",
-      "description": "$25"
-    },
     {
       "id": "bcd75c5ef62fcd27",
       "title": "Hockey Happy Hour",
@@ -332,6 +52,15 @@
       "description": "NO COVER"
     },
     {
+      "id": "5551556313ee4665",
+      "title": "Rachel Peace",
+      "venue": "Gravity Espresso & Wine Bar",
+      "start": "2026-12-10T18:30:00-06:00",
+      "url": "https://www.stagehand.app/events/24550",
+      "description": "By Donation tips gratefully accepted",
+      "end": "2026-12-10T20:30:00-06:00"
+    },
+    {
       "id": "7ee33a901db8b084",
       "title": "Jazz & Soul at The Attic",
       "venue": "The Attic",
@@ -348,15 +77,6 @@
       "description": "$40"
     },
     {
-      "id": "88bf8032f3f78e23",
-      "title": "Ross Fizzard",
-      "venue": "Gravity Espresso & Wine Bar",
-      "start": "2026-12-11T18:31:00-06:00",
-      "url": "https://www.stagehand.app/events/24348",
-      "description": "",
-      "end": "2026-12-11T20:30:00-06:00"
-    },
-    {
       "id": "d7aa3003198ab75f",
       "title": "STEVE PINEO'S CHRISTMAS SHOW!",
       "venue": "Ironwood Stage & Grill",
@@ -371,6 +91,14 @@
       "start": "2026-12-12T11:00:00-06:00",
       "url": "https://www.studiobell.ca/whats-on/event/nmc-tours-greatest-hits-2026-11/",
       "description": "Dive into the world of music technology and explore unique instruments from the National Music Centre’s world-renowned collection."
+    },
+    {
+      "id": "1fa9b349c04f16c9",
+      "title": "Winter Weekends: Cantares Latin Choir",
+      "venue": "Studio Bell",
+      "start": "2026-12-12T11:00:00-06:00",
+      "url": "https://www.studiobell.ca/whats-on/event/winter-weekends-cantares-latin-choir/",
+      "description": "Join us for a special Winter Weekend performance at Studio Bell, home of the National Music Centre, presented with the support of Baker Tilly."
     },
     {
       "id": "3d3909a09e7df3ff",
@@ -398,12 +126,20 @@
       "description": "Take an exclusive tour backstage at Studio Bell and see music come to life in the National Music Centre’s recording studios!"
     },
     {
-      "id": "0d79b1cacf9c874a",
-      "title": "9TH AVENUE BIG BAND CHRISTMAS SHOW!",
+      "id": "b1667f414c00f4c9",
+      "title": "NINTH AVENUE BIG BAND XMAS SPECTACULAR with KATE STEVENS",
       "venue": "Ironwood Stage & Grill",
       "start": "2026-12-12T14:00:00-06:00",
       "url": "https://www.stagehand.app/events/24178",
       "description": "$35 ADULTS/$17 STUDENTS"
+    },
+    {
+      "id": "265a20bd56ae559f",
+      "title": "Winter Weekends: Cantares Latin Choir",
+      "venue": "Studio Bell",
+      "start": "2026-12-12T14:00:00-06:00",
+      "url": "https://www.studiobell.ca/whats-on/event/winter-weekends-cantares-latin-choir/",
+      "description": "Join us for a special Winter Weekend performance at Studio Bell, home of the National Music Centre, presented with the support of Baker Tilly."
     },
     {
       "id": "2fcdd2095543a1ad",
@@ -454,6 +190,14 @@
       "description": "Take an exclusive tour backstage at Studio Bell and see music come to life in the National Music Centre’s recording studios!"
     },
     {
+      "id": "6f2233f376ff8a68",
+      "title": "CIBC Backbeat: Bow & Tell with Sora Kim",
+      "venue": "Studio Bell",
+      "start": "2026-12-13T13:00:00-06:00",
+      "url": "https://www.studiobell.ca/whats-on/event/bow-and-tell-9/",
+      "description": "Join us in Studio Bell's PlayLab on World Violin Day for a hands-on violin experience designed for young explorers and future musicians alike!"
+    },
+    {
       "id": "f730d8a79042b46d",
       "title": "NMC Tours: Backstage Pass",
       "venue": "Studio Bell",
@@ -471,8 +215,8 @@
       "end": "2026-12-13T16:30:00-06:00"
     },
     {
-      "id": "dbb3aa49900c20f3",
-      "title": "9TH AVENUE BIG BAND CHRISTMAS SHOW!",
+      "id": "935b23fd77f36db3",
+      "title": "NINTH AVENUE BIG BAND XMAS SPECTACULAR with KATE STEVENS",
       "venue": "Ironwood Stage & Grill",
       "start": "2026-12-13T14:00:00-06:00",
       "url": "https://www.stagehand.app/events/24179",
@@ -594,11 +338,11 @@
       "description": "Recurring series published by The Attic; confirm details before attending."
     },
     {
-      "id": "82f06d94575c82c9",
-      "title": "LITTLE BROWN JUG BRASS BAND \"Holiday Spirits\"",
+      "id": "82def541cabe304c",
+      "title": "LITTLE BROWN JUG BRASS \"Holiday Spirits\"",
       "venue": "Ironwood Stage & Grill",
       "start": "2026-12-17T19:30:00-06:00",
-      "url": "https://www.stagehand.app/artists/2303",
+      "url": "https://www.stagehand.app/events/24549",
       "description": "$25"
     },
     {
@@ -618,12 +362,12 @@
       "description": "Venue: Festival Hall"
     },
     {
-      "id": "e2576731b9495629",
-      "title": "JORY KINJO",
+      "id": "37392f9319c7892c",
+      "title": "JORY KINJO featuring DAVID PASTORIUS, JASON VALLEAU with Aaron Young, Brandon Smith, Gareth Hughs, Freddy B., Kaley Kinjo & Orlando Retana",
       "venue": "Ironwood Stage & Grill",
       "start": "2026-12-18T20:00:00-06:00",
       "url": "https://www.stagehand.app/events/24182",
-      "description": ""
+      "description": "$30"
     },
     {
       "id": "fabf19f19dc1faae",
@@ -666,8 +410,8 @@
       "description": "Take an exclusive tour backstage at Studio Bell and see music come to life in the National Music Centre’s recording studios!"
     },
     {
-      "id": "dc44720332e3da75",
-      "title": "9TH AVENUE BIG BAND CHRISTMAS SHOW!",
+      "id": "9d6526dd2a10211b",
+      "title": "NINTH AVENUE BIG BAND XMAS SPECTACULAR with KATE STEVENS",
       "venue": "Ironwood Stage & Grill",
       "start": "2026-12-19T14:00:00-06:00",
       "url": "https://www.stagehand.app/events/24180",
@@ -747,12 +491,36 @@
       "description": "Take an exclusive tour backstage at Studio Bell and see music come to life in the National Music Centre’s recording studios!"
     },
     {
+      "id": "e21518fab5e830bd",
+      "title": "Winter Weekends: Elbow River Bells",
+      "venue": "Studio Bell",
+      "start": "2026-12-20T12:00:00-06:00",
+      "url": "https://www.studiobell.ca/whats-on/event/winter-weekends-elbow-river-bells/",
+      "description": "Join us for a special Winter Weekend performance at Studio Bell, home of the National Music Centre, presented with the support of Baker Tilly."
+    },
+    {
+      "id": "80ecd7170d8966b3",
+      "title": "Sonabelles A Cappella Holiday Jingle, Mingle + Munch",
+      "venue": "The King Eddy",
+      "start": "2026-12-20T12:30:00-06:00",
+      "url": "https://kingeddy.ca/event/sonabelles-a-cappella-holiday-jingle-mingle-munch/",
+      "description": "12:30 pm Adults: $45. Kids (3-12): $15."
+    },
+    {
       "id": "f313d44fb57ed523",
       "title": "NMC Tours: Backstage Pass",
       "venue": "Studio Bell",
       "start": "2026-12-20T13:30:00-06:00",
       "url": "https://www.studiobell.ca/whats-on/event/nmc-tours-backstage-pass-2026-14/",
       "description": "Take an exclusive tour backstage at Studio Bell and see music come to life in the National Music Centre’s recording studios!"
+    },
+    {
+      "id": "5b19ae9ab02c7343",
+      "title": "Winter Weekends: Elbow River Bells",
+      "venue": "Studio Bell",
+      "start": "2026-12-20T13:30:00-06:00",
+      "url": "https://www.studiobell.ca/whats-on/event/winter-weekends-elbow-river-bells/",
+      "description": "Join us for a special Winter Weekend performance at Studio Bell, home of the National Music Centre, presented with the support of Baker Tilly."
     },
     {
       "id": "f2bbc360e16898a7",
@@ -771,12 +539,28 @@
       "description": "Dive into the world of music technology and explore unique instruments from the National Music Centre’s world-renowned collection."
     },
     {
+      "id": "4e0d5886bf634032",
+      "title": "ROBERT VINCELLI and FRIENDS CHRISTMAS SHOW",
+      "venue": "Ironwood Stage & Grill",
+      "start": "2026-12-20T18:00:00-06:00",
+      "url": "https://www.stagehand.app/events/24537",
+      "description": "$10 (PROCEEDS GO TO CHARITY)"
+    },
+    {
       "id": "f8c80255184e90a2",
       "title": "The Jazz Room: A Journey to the Heart of New Orleans",
       "venue": "Studio Bell",
       "start": "2026-12-20T18:00:00-06:00",
       "url": "https://www.studiobell.ca/whats-on/event/the-jazz-room-2026-12-20/",
       "description": "Welcome to The Jazz Room! Step into iconic venues, be swept away by world-class musicians, and rediscover timeless hits and legendary tributes."
+    },
+    {
+      "id": "6939487e16eb584a",
+      "title": "Sunday December 20",
+      "venue": "Lantern Community Church",
+      "start": "2026-12-20T19:00:00-06:00",
+      "url": "https://www.lanternchurch.com/",
+      "description": "Sunday December 20 Time: 6:15 ish Location: 1407 - 10th Ave SE ​____ Free Admission Donations Welcome"
     },
     {
       "id": "09c727a08024b36a",
@@ -1016,12 +800,12 @@
       "description": "$60"
     },
     {
-      "id": "a1dca654f1945db8",
-      "title": "New Year’s Eve with Dueling Piano Kings",
+      "id": "82cd5b9b606bba08",
+      "title": "New Year’s Eve with Dueling Piano Kings (SOLD OUT)",
       "venue": "The King Eddy",
       "start": "2026-12-31T21:30:00-06:00",
       "url": "https://kingeddy.ca/event/new-years-eve-with-dueling-piano-kings-2026/",
-      "description": "9:30 pm General: $35, Premium: $60"
+      "description": "9:30 pm $35 – $60"
     },
     {
       "id": "aa8b6e8a894b2ab2",
@@ -1841,6 +1625,38 @@
       "description": "Recurring series published by The Attic; confirm details before attending."
     },
     {
+      "id": "d07dc84eeb561a28",
+      "title": "Jazz & Soul at The Attic",
+      "venue": "The Attic",
+      "start": "2027-04-01T19:30:00-06:00",
+      "url": "https://www.theatticyyc.ca/events",
+      "description": "Recurring series published by The Attic; confirm details before attending."
+    },
+    {
+      "id": "ecba6215d9605372",
+      "title": "Carly's Angels Drag Show",
+      "venue": "The Attic",
+      "start": "2027-04-03T20:00:00-06:00",
+      "url": "https://www.theatticyyc.ca/events",
+      "description": "Recurring series published by The Attic; confirm details before attending."
+    },
+    {
+      "id": "7bb0b6347d3a4cb0",
+      "title": "Morning Glory Burlesque Brunch",
+      "venue": "The Attic",
+      "start": "2027-04-04T12:00:00-06:00",
+      "url": "https://www.theatticyyc.ca/events",
+      "description": "Recurring series published by The Attic; confirm details before attending."
+    },
+    {
+      "id": "835d4e62253ed198",
+      "title": "Laugh Loft Stand-Up Comedy",
+      "venue": "The Attic",
+      "start": "2027-04-04T19:30:00-06:00",
+      "url": "https://www.theatticyyc.ca/events",
+      "description": "Recurring series published by The Attic; confirm details before attending."
+    },
+    {
       "id": "2f3cb59e7f1ce5b0",
       "title": "Charlie Cunningham at Festival Hall",
       "venue": "Festival Hall",
@@ -1885,13 +1701,13 @@
     {
       "venue": "Festival Hall",
       "ok": true,
-      "events": 5,
+      "events": 4,
       "url": "https://www.calgaryfolkfest.com/whats-on"
     },
     {
       "venue": "Gravity Espresso & Wine Bar",
       "ok": true,
-      "events": 13,
+      "events": 9,
       "url": "https://www.gravitycoffeeroasters.com/"
     },
     {
@@ -1915,7 +1731,7 @@
     {
       "venue": "Ironwood Stage & Grill",
       "ok": true,
-      "events": 68,
+      "events": 61,
       "url": "https://ironwoodstage.ca/events/"
     },
     {
@@ -1927,7 +1743,7 @@
     {
       "venue": "Lantern Community Church",
       "ok": true,
-      "events": 0,
+      "events": 1,
       "url": "https://www.lanternchurch.com/"
     },
     {
@@ -1951,13 +1767,13 @@
     {
       "venue": "Studio Bell",
       "ok": true,
-      "events": 86,
+      "events": 80,
       "url": "https://www.studiobell.ca/whats-on"
     },
     {
       "venue": "The King Eddy",
       "ok": true,
-      "events": 28,
+      "events": 23,
       "url": "https://kingeddy.ca/whats-on/"
     },
     {
